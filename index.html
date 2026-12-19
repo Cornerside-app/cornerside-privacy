@@ -60,7 +60,7 @@ footer{color:var(--steel);font-size:.85rem;margin-top:3.5rem;letter-spacing:.18e
 
   <p class="eyebrow">Cornerside · iOS and Android</p>
   <h1>Privacy Policy</h1>
-  <p class="lede">Last updated 17 December 2026</p>
+  <p class="lede">Last updated 18 December 2026</p>
 
   <div class="card">
     <h2 style="margin-top:0">The short version</h2>
@@ -95,6 +95,11 @@ footer{color:var(--steel);font-size:.85rem;margin-top:3.5rem;letter-spacing:.18e
   <p>
     The plans your coach writes for you, and the workouts you log (exercises, sets, weights,
     reps and when you trained). Coaches also keep premade plans and an exercise video library.
+  </p>
+  <p>
+    Your gym (the game that builds a gym as you show up) is counted from those workouts and your
+    check-ins: how many plates you have loaded, which wins you have already seen, and the style of gym
+    your coach picked. It never counts your weight, calories or photos.
   </p>
 
   <h3>Messages</h3>
@@ -173,6 +178,31 @@ footer{color:var(--steel);font-size:.85rem;margin-top:3.5rem;letter-spacing:.18e
     your face or fingerprint data. The setting is kept on your phone.
   </p>
 
+  <h3>Alerts</h3>
+  <p>
+    Alerts are optional. Cornerside asks before turning them on, and you can turn each kind off in the
+    app or in your phone's settings. A client is alerted to a new message from their coach, a reviewed
+    check-in or a new program; a coach to a new message from a client, a new check-in or a message the
+    safety screen highlighted. To send them, Cornerside keeps your phone's alert address (a push token
+    from Expo), which kind of phone it is and when it last checked in, plus your alert switches. The
+    token is removed when you sign out, when the app is deleted from the phone, or with your account.
+  </p>
+  <p>
+    An alert shows the sender's first name and, for a message, its first 100 characters, so that text
+    can appear on your lock screen. A highlighted message's alert never shows its words. No alert ever
+    mentions weight, calories, photos or check-in answers. While an alert waits to go out, its text is
+    kept for at most a day, then deleted. Alerts travel through Expo's push service and then Apple's
+    (or Google's) to reach your phone, under
+    <a href="https://expo.dev/privacy">Expo's privacy policy</a>.
+  </p>
+
+  <h3>App updates</h3>
+  <p>
+    Cornerside can fix itself between App Store versions: when it opens, it asks Expo whether a newer
+    version of the app's own code is available and downloads it. That check sends which version and
+    which kind of phone you have, never anything you put into the app.
+  </p>
+
   <h3>Apple Health</h3>
   <p>
     Apple Health is optional, and it is off until you tap Connect Apple Health in the Progress tab.
@@ -225,6 +255,32 @@ footer{color:var(--steel);font-size:.85rem;margin-top:3.5rem;letter-spacing:.18e
     is not read in this version, and this page will say exactly what it reads before it does.
   </p>
 
+  <h3>Intake questions</h3>
+  <p>
+    Your coach may ask you questions when you join. Your answers are visible to you and your coach
+    (and the owner or manager of your coach's business) while you are coached, and are part of the data
+    your coach can export. When coaching ends, your coach can no longer see them. Answers are checked by
+    the same fixed word rules as messages. If you tell us you may be in crisis, the app shows a support
+    line; we do not contact anyone for you.
+  </p>
+
+  <h3>Sessions and your calendar link</h3>
+  <p>
+    Your coach can add phone, video or in-person sessions with you, and Cornerside can give you and
+    your coach a private calendar link for a calendar app. It lists training days, check-in days and
+    sessions, and shows clients by first name only. Anyone who has the link can read that calendar, so
+    keep it private. Reset the link in Settings to stop an old link working.
+  </p>
+
+  <h3>Calendly (coaches)</h3>
+  <p>
+    If a coach connects Calendly, Cornerside keeps the coach's Calendly access token in an encrypted
+    vault and receives the bookings made with that Calendly account: the invitee's name, email, the time
+    and the event name. We use them only to show the coach's sessions and to match a booking to a client.
+    The invitee's email is never included in the coach's export. A coach can disconnect at any time in
+    Settings, which removes the token.
+  </p>
+
   <h2>Who can see what</h2>
   <ul>
     <li>
@@ -232,7 +288,7 @@ footer{color:var(--steel);font-size:.85rem;margin-top:3.5rem;letter-spacing:.18e
     </li>
     <li>
       <strong>Your coach</strong> sees your name, your plan, the workouts and food you log,
-      your recipes, your messages to them and your check-ins, and your Apple Health numbers if you
+      your recipes, your messages to them, your check-ins and intake answers, your sessions, and your Apple Health numbers if you
       connected it, while they are coaching you. Your coach can download a copy of what they can
       see, health numbers included, to keep their own records.
     </li>
@@ -250,7 +306,8 @@ footer{color:var(--steel);font-size:.85rem;margin-top:3.5rem;letter-spacing:.18e
     Your data is stored with <a href="https://supabase.com/privacy">Supabase</a>, our database
     and sign-in provider, on servers in the United States (Oregon). It is sent over encrypted
     connections, and access rules in the database decide who can read each row. The browser version, at
-    cornerside.expo.app, is served by Expo; what you put into it is stored in the same place.
+    cornerside.expo.app, is served by Expo; what you put into it is stored in the same place. Alerts and
+    app updates go through Expo, as described above.
   </p>
 
   <h2>What Cornerside never does</h2>
